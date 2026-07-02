@@ -1,0 +1,20 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# 你的日志文件夹
+logs/
+
+# 本地向量数据库（通常很大，建议不上传，或者只上传空结构）
+chroma_db/
+
+# IDE 配置（可选，看你是否需要保留 PyCharm 配置）
+.idea/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
